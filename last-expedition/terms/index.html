@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Terms of Service of Last Expedition, an Android game by Devolab Studios.">
+<title>Last Expedition Terms of Service</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  body{margin:0}
+  :root{
+    color-scheme:light;
+    --bg:#EAEDEC;
+    --surface:#FFFFFF;
+    --fg:#1B211F;
+    --fg-muted:#4C544F;
+    --border:#D5D9D6;
+    --accent:#A14D24;
+    --accent-soft:#F0E1D8;
+    --font-display:'Source Serif 4',Georgia,'Times New Roman',serif;
+    --font-body:'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    --font-mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#15181A;
+      --surface:#1D2224;
+      --fg:#E8EAE7;
+      --fg-muted:#9BA39D;
+      --border:#30363A;
+      --accent:#E58A5C;
+      --accent-soft:rgba(229,138,92,0.14);
+      color-scheme:dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#15181A;
+    --surface:#1D2224;
+    --fg:#E8EAE7;
+    --fg-muted:#9BA39D;
+    --border:#30363A;
+    --accent:#E58A5C;
+    --accent-soft:rgba(229,138,92,0.14);
+    color-scheme:dark;
+  }
+
+  *{box-sizing:border-box}
+  body{
+    background:var(--bg);
+    color:var(--fg);
+    font-family:var(--font-body);
+    font-size:16px;
+    line-height:1.6;
+    padding-left:max(16px, env(safe-area-inset-left, 0px));
+    padding-right:max(16px, env(safe-area-inset-right, 0px));
+  }
+  @media (prefers-reduced-motion: no-preference){
+    html{scroll-behavior:smooth}
+  }
+  a{color:var(--accent)}
+  a:focus-visible, button:focus-visible, summary:focus-visible{
+    outline:2px solid var(--accent);
+    outline-offset:2px;
+  }
+
+  .page{max-width:920px;margin-inline:auto;padding-block:40px 64px}
+
+  header.doc-head{margin-bottom:40px}
+  .eyebrow{
+    font-family:var(--font-mono);
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--accent);
+    margin:0 0 14px;
+  }
+  h1.title{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:clamp(32px,6vw,46px);
+    line-height:1.08;
+    margin:0 0 8px;
+    text-wrap:balance;
+  }
+  .subtitle{
+    font-size:17px;
+    color:var(--fg-muted);
+    margin:0 0 28px;
+  }
+
+  .placard{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:1px;
+    background:var(--border);
+    border:1px solid var(--border);
+    border-radius:10px;
+    overflow:hidden;
+  }
+  .placard div{
+    background:var(--surface);
+    padding:12px 14px;
+    min-width:0;
+  }
+  .placard .k{
+    font-family:var(--font-mono);
+    font-size:10px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--fg-muted);
+    margin:0 0 4px;
+  }
+  .placard .v{
+    font-family:var(--font-mono);
+    font-size:13px;
+    color:var(--fg);
+    word-break:break-word;
+  }
+  @media (max-width:560px){
+    .placard{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+
+  .summary{
+    margin-top:28px;
+    background:var(--accent-soft);
+    border:1px solid var(--border);
+    border-radius:10px;
+    padding:20px 22px;
+  }
+  .summary h2{
+    font-family:var(--font-body);
+    font-size:13px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--fg-muted);
+    margin:0 0 12px;
+  }
+  .summary ul{margin:0;padding-left:1.1em}
+  .summary li{margin:0 0 8px;max-width:62ch}
+  .summary li:last-child{margin-bottom:0}
+
+  .layout{
+    display:grid;
+    grid-template-columns:220px minmax(0,1fr);
+    gap:48px;
+    align-items:start;
+    margin-top:48px;
+  }
+  @media (max-width:800px){
+    .layout{grid-template-columns:1fr}
+  }
+
+  nav.toc{
+    position:sticky;
+    top:24px;
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+  }
+  nav.toc a{
+    font-size:14px;
+    color:var(--fg-muted);
+    text-decoration:none;
+    padding:7px 10px;
+    border-radius:7px;
+    display:flex;
+    gap:10px;
+    min-width:0;
+  }
+  nav.toc a span.n{
+    font-family:var(--font-mono);
+    font-size:12px;
+    color:var(--border);
+    flex:none;
+  }
+  nav.toc a.active{
+    background:var(--accent-soft);
+    color:var(--fg);
+  }
+  nav.toc a.active span.n{color:var(--accent)}
+  nav.toc a:hover{color:var(--fg)}
+
+  @media (max-width:800px){
+    nav.toc{
+      position:static;
+      flex-direction:row;
+      overflow-x:auto;
+      gap:8px;
+      padding-bottom:10px;
+      border-bottom:1px solid var(--border);
+      -webkit-overflow-scrolling:touch;
+    }
+    nav.toc a{
+      white-space:nowrap;
+      border:1px solid var(--border);
+      flex:none;
+    }
+    nav.toc a.active{border-color:var(--accent)}
+  }
+
+  main{min-width:0}
+  section{
+    padding-bottom:36px;
+    margin-bottom:36px;
+    border-bottom:1px solid var(--border);
+    scroll-margin-top:24px;
+  }
+  section:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+
+  .sec-head{
+    display:flex;
+    align-items:baseline;
+    gap:14px;
+    margin-bottom:14px;
+  }
+  .sec-head .n{
+    font-family:var(--font-mono);
+    font-size:14px;
+    color:var(--accent);
+    flex:none;
+  }
+  h2.sec-title{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:22px;
+    margin:0;
+    text-wrap:balance;
+  }
+  h3.sub-title{
+    font-family:var(--font-body);
+    font-weight:600;
+    font-size:15px;
+    margin:22px 0 8px;
+  }
+  section p{max-width:66ch;margin:0 0 14px;color:var(--fg)}
+  section p:last-child{margin-bottom:0}
+  section ul{max-width:66ch;margin:0 0 14px;padding-left:1.2em}
+  section li{margin:0 0 6px}
+
+  .providers{display:flex;flex-direction:column;gap:10px;max-width:66ch;margin:14px 0}
+  .provider{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:12px;
+    padding:12px 14px;
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:8px;
+    flex-wrap:wrap;
+  }
+  .provider .name{font-weight:600}
+  .provider .role{color:var(--fg-muted);font-size:14px}
+  .provider a{font-family:var(--font-mono);font-size:13px;white-space:nowrap}
+
+  footer{
+    margin-top:56px;
+    padding-top:28px;
+    border-top:1px solid var(--border);
+  }
+  footer p{color:var(--fg-muted);max-width:60ch;margin:0 0 16px}
+  .contact-row{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
+  }
+  .contact-row code{
+    font-family:var(--font-mono);
+    font-size:14px;
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:7px;
+    padding:8px 12px;
+    user-select:all;
+  }
+  button.copy{
+    font-family:var(--font-body);
+    font-size:13px;
+    font-weight:600;
+    color:var(--fg);
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:7px;
+    padding:8px 14px;
+    cursor:pointer;
+  }
+  button.copy:hover{border-color:var(--accent)}
+  .foot-note{
+    font-family:var(--font-mono);
+    font-size:12px;
+    color:var(--fg-muted);
+    margin-top:24px;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="doc-head">
+    <p class="eyebrow">Devolab Studios</p>
+    <h1 class="title">Terms of Service</h1>
+    <p class="subtitle">Last Expedition, a survival &amp; colony game for Android</p>
+
+    <div class="placard">
+      <div><p class="k">Applies to</p><p class="v">com.devolabstudios.lastexpedition</p></div>
+      <div><p class="k">Effective</p><p class="v">2 Jan 2027</p></div>
+      <div><p class="k">Version</p><p class="v">1.0</p></div>
+      <div><p class="k">Status</p><p class="v">Active</p></div>
+    </div>
+
+    <div class="summary">
+      <h2>In plain language</h2>
+      <ul>
+        <li>The game is free to play and is meant for players aged 13 and over.</li>
+        <li>It needs an internet connection. Your progress is kept on your device.</li>
+        <li>You may share videos of your play. Please don't copy or resell the game.</li>
+        <li>The consumer rights your own country gives you always apply.</li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc" aria-label="Sections">
+      <a href="#s1"><span class="n">01</span>Agreement</a>
+      <a href="#s2"><span class="n">02</span>Who can play</a>
+      <a href="#s3"><span class="n">03</span>Your licence</a>
+      <a href="#s4"><span class="n">04</span>Fair use</a>
+      <a href="#s5"><span class="n">05</span>Connection</a>
+      <a href="#s6"><span class="n">06</span>Price and ads</a>
+      <a href="#s7"><span class="n">07</span>Updates</a>
+      <a href="#s8"><span class="n">08</span>Ownership</a>
+      <a href="#s9"><span class="n">09</span>Ending</a>
+      <a href="#s10"><span class="n">10</span>Responsibility</a>
+      <a href="#s11"><span class="n">11</span>Consumer rights</a>
+      <a href="#s12"><span class="n">12</span>Law</a>
+      <a href="#s13"><span class="n">13</span>Changes</a>
+      <a href="#s14"><span class="n">14</span>Contact</a>
+    </nav>
+
+    <main>
+
+      <section id="s1">
+        <div class="sec-head"><span class="n">01</span><h2 class="sec-title">These terms</h2></div>
+        <p>These terms are an agreement between you and Devolab Studios ("we," "us," "our") for the Android game Last Expedition (package <code style="font-family:var(--font-mono)">com.devolabstudios.lastexpedition</code>). By installing or playing the game you accept them. If you do not accept them, please do not play, and uninstall the game.</p>
+<p>You get the game through Google Play, so Google Play's own terms also apply to the download.</p>
+      </section>
+
+      <section id="s2">
+        <div class="sec-head"><span class="n">02</span><h2 class="sec-title">Who can play</h2></div>
+        <p>The game is meant for players aged 13 and over. If you are under the age at which you can make an agreement where you live, ask a parent or guardian to read these terms and agree to them for you.</p>
+      </section>
+
+      <section id="s3">
+        <div class="sec-head"><span class="n">03</span><h2 class="sec-title">What you may do with the game</h2></div>
+        <p>We give you a personal, non-exclusive, non-transferable right to install and play the game on your own devices, free of charge, for non-commercial use.</p>
+<p>You may record, stream and share videos and pictures of your play, and earn money from them through the platform you post on. Please do not suggest that we made or endorse them.</p>
+      </section>
+
+      <section id="s4">
+        <div class="sec-head"><span class="n">04</span><h2 class="sec-title">What you may not do</h2></div>
+        <ul><li>Sell, rent or redistribute the game, or publish changed copies of it.</li>
+<li>Take its art, music, voices, story or code for use in something else.</li>
+<li>Take the game apart or work out its source code, except where the law gives you the right to.</li>
+<li>Use the game to spread harmful software or to break the law.</li></ul>
+      </section>
+
+      <section id="s5">
+        <div class="sec-head"><span class="n">05</span><h2 class="sec-title">Internet connection and your progress</h2></div>
+        <p>The game needs an internet connection to play. It uses it to get the current time, because crops and buildings take real time. Your provider may charge you for data.</p>
+<p>Your progress is kept on your device, not on a server of ours. If you uninstall the game, clear its storage or lose the device, your progress may be gone and we cannot restore it. Android's own backup may keep a copy if you have it switched on.</p>
+      </section>
+
+      <section id="s6">
+        <div class="sec-head"><span class="n">06</span><h2 class="sec-title">Price, purchases and ads</h2></div>
+        <p>The game is free and nothing in it can be bought. The current version shows no ads.</p>
+<p>A later version may offer ads that you choose to watch for a reward in the game. If it does, we will update the <a href="../privacy/">Privacy Policy</a> first. Items and rewards in the game have no value in money and cannot be exchanged for it.</p>
+      </section>
+
+      <section id="s7">
+        <div class="sec-head"><span class="n">07</span><h2 class="sec-title">Updates and availability</h2></div>
+        <p>We may update the game to fix faults, change its balance or add content. Some updates may be needed to keep playing. We may also stop offering the game or parts of it. If we plan to stop it for good, we will say so on its Google Play page beforehand where we reasonably can.</p>
+      </section>
+
+      <section id="s8">
+        <div class="sec-head"><span class="n">08</span><h2 class="sec-title">Who owns the game</h2></div>
+        <p>The game and everything in it, including its name, story, art, music and code, belongs to Devolab Studios or to those who have licensed it to us. These terms give you the right to play it, not to own it.</p>
+      </section>
+
+      <section id="s9">
+        <div class="sec-head"><span class="n">09</span><h2 class="sec-title">Ending this agreement</h2></div>
+        <p>You can end this agreement at any time by uninstalling the game. Your right to play ends if you seriously break these terms.</p>
+      </section>
+
+      <section id="s10">
+        <div class="sec-head"><span class="n">10</span><h2 class="sec-title">Our responsibility to you</h2></div>
+        <p>We work to keep the game running well, but we cannot promise that it will always be available or free of faults, or that it will run on every device.</p>
+<p>As far as the law allows, we are not responsible for losses we could not reasonably have foreseen, or for lost progress caused by your device, its storage or your connection.</p>
+<p><strong>Nothing in these terms limits responsibility that the law does not let us limit,</strong> such as for harm caused on purpose or by gross negligence, or for death or injury.</p>
+      </section>
+
+      <section id="s11">
+        <div class="sec-head"><span class="n">11</span><h2 class="sec-title">Your rights as a consumer</h2></div>
+        <p>If you are a consumer, the law of the country you live in gives you rights that no agreement can take away, including rights about digital content that does not work as it should. These terms do not affect them.</p>
+      </section>
+
+      <section id="s12">
+        <div class="sec-head"><span class="n">12</span><h2 class="sec-title">Law and disputes</h2></div>
+        <p>If something goes wrong, please write to us first, and we will try to put it right.</p>
+<p>These terms are governed by the law of the Republic of Azerbaijan. If you are a consumer living elsewhere, you also keep the protection of the mandatory laws of your own country, and you may bring a claim in its courts where that law says so.</p>
+      </section>
+
+      <section id="s13">
+        <div class="sec-head"><span class="n">13</span><h2 class="sec-title">Changes to these terms</h2></div>
+        <p>We may change these terms when the game or the law changes. We will post the new version here and change the date at the top. Important changes will also be mentioned in the game's release notes. If you do not agree to a change, you can stop playing and uninstall the game.</p>
+      </section>
+
+      <section id="s14">
+        <div class="sec-head"><span class="n">14</span><h2 class="sec-title">Contact us</h2></div>
+        <p>Questions about these terms or the game:</p>
+<div class="contact-row"><code id="email">devolabstudios@gmail.com</code><button class="copy" id="copyBtn" type="button">Copy email</button></div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer>
+    <p>These terms cover the Last Expedition mobile game only. See also the <a href="../privacy/">Privacy Policy</a>.</p>
+    <p class="foot-note">LAST-EXPEDITION / TERMS-OF-SERVICE / REV. 1.0 / 2 JAN 2027</p>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  try{
+    var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+    var map = {};
+    links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+    var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+    if ('IntersectionObserver' in window && sections.length){
+      var current = null;
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if (entry.isIntersecting){
+            if (current) current.classList.remove('active');
+            current = map[entry.target.id];
+            if (current) current.classList.add('active');
+          }
+        });
+      }, { rootMargin: '-10% 0px -70% 0px', threshold: 0 });
+      sections.forEach(function(s){ io.observe(s); });
+    }
+  }catch(e){}
+
+  var btn = document.getElementById('copyBtn');
+  var email = document.getElementById('email');
+  if (btn && email){
+    btn.addEventListener('click', function(){
+      var text = email.textContent;
+      var done = function(){
+        var old = btn.textContent;
+        btn.textContent = 'Copied';
+        setTimeout(function(){ btn.textContent = old; }, 1500);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          var range = document.createRange();
+          range.selectNodeContents(email);
+          var sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+        });
+      } else {
+        var range = document.createRange();
+        range.selectNodeContents(email);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
