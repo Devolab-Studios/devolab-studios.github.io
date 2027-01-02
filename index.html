@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devolab Studios</title>
+<meta name="description" content="Devolab Studios makes Last Expedition, a survival game for Android set on Mars and Europa.">
+<meta property="og:title" content="Last Expedition, by Devolab Studios">
+<meta property="og:description" content="Crash on Mars, build a colony, and find the way home.">
+<meta property="og:image" content="https://devolab-studios.github.io/img/mars.jpg">
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#140a08;color:#fff;color-scheme:dark;font:17px/1.55 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,8vw,88px)}
+h2{font-size:clamp(34px,4.6vw,52px)}
+p{margin:14px 0 0;max-width:46ch}
+.side{padding-left:max(5vw,20px,env(safe-area-inset-left,0px));padding-right:max(5vw,20px,env(safe-area-inset-right,0px))}
+.scene{position:relative;display:flex;flex-direction:column;background-repeat:no-repeat;background-size:100% calc(100% + 4px),cover}
+.mars{min-height:min(94vh,900px);gap:clamp(36px,6vh,64px);padding-block:26px 44px;
+  background-image:linear-gradient(#140a08b3,#140a0880 38%,#140a0800 62%,#2b120a00 84%,#2b120a 98%),url(img/mars.jpg);background-position:0 -2px,58% 100%}
+.mars .logo{width:150px;align-self:flex-start}
+.mars p{font-size:clamp(18px,2vw,21px)}
+.acts{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;background:#e2602a;color:#140a08;font-weight:600;text-decoration:none;border-radius:6px}
+.btn:hover{background:#f27a45}
+.play{background:#2b120a;padding-block:clamp(36px,6vw,80px);display:grid;gap:clamp(40px,6vw,80px)}
+.europa p{text-wrap:balance}
+.row{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,56px);align-items:center;width:100%;max-width:1240px;margin-inline:auto}
+.row img{width:100%;border-radius:6px}
+.row.flip{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.row.flip img{order:2}
+.night,footer{position:relative;z-index:1}
+.night{background:#070b1f;margin-bottom:-2px}
+.europa{min-height:min(86vh,820px);justify-content:center;background-color:#070b1f;
+  background-image:linear-gradient(#070b1f 2%,#070b1f00 22%,#070b1f00 82%,#070b1f 98%),url(img/europa.jpg);background-position:0 -2px,72% 50%}
+footer{background:#070b1f;margin-top:-2px;padding-block:36px 44px;display:flex;flex-wrap:wrap;gap:16px 36px;align-items:center}
+footer img{width:120px;margin-right:auto}
+footer a{padding-block:10px}
+@media(max-width:760px){
+  .row,.row.flip{grid-template-columns:minmax(0,1fr)}
+  .row.flip img{order:0}
+  .europa{min-height:640px;justify-content:flex-start;padding-top:56px;background-position:0 -2px,66% 100%;
+    background-image:linear-gradient(#070b1f 12%,#070b1fb0 34%,#070b1f00 55%,#070b1f00 85%,#070b1f 98%),url(img/europa.jpg)}
+  footer{flex-direction:column;align-items:flex-start;gap:6px}
+  footer img{margin:0 0 8px}
+}
+</style>
+</head>
+<body>
+<header class="scene mars side">
+  <img class="logo" src="img/devolab.png" alt="Devolab Studios">
+  <div>
+    <h1>Last Expedition</h1>
+    <p>Your ship came down on Mars. Stay alive, build a colony, and find the parts that will take you home.</p>
+    <div class="acts">
+      <a class="btn" href="https://www.youtube.com/watch?v=P7cgwNKGafs">Watch the trailer</a>
+      <!-- Swap for the store link once the game is public: https://play.google.com/store/apps/details?id=com.devolabstudios.lastexpedition -->
+      <span>Coming to Google Play for Android</span>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="play side">
+    <div class="row">
+      <img src="img/colony.jpg" width="1280" height="720" loading="lazy" alt="Placing a building on a grid beside a dome and a crashed capsule on Mars">
+      <div><h2>Build a place to live</h2><p>Mine the rocks around you, grow food, and keep air, water and power running through the Martian night.</p></div>
+    </div>
+  </section>
+  <section class="play night side">
+    <div class="row flip">
+      <img src="img/raid.jpg" width="1280" height="720" loading="lazy" alt="A flying saucer lowers spider-like aliens beside a turret on an icy moon at night">
+      <div><h2>Hold it when they land</h2><p>Aliens raid the colony. Put up walls, power the turrets, and repair what they break.</p></div>
+    </div>
+  </section>
+  <section class="scene europa side">
+    <h2>Then cross to Europa</h2>
+    <p>A second world of ice under Jupiter, with people to find, mountains to climb, and choices that decide how the story ends.</p>
+  </section>
+</main>
+<footer class="side">
+  <img src="img/devolab.png" alt="Devolab Studios">
+  <a href="mailto:devolabstudios@gmail.com">devolabstudios@gmail.com</a>
+  <a href="https://www.youtube.com/@DevolabStudios">YouTube</a>
+  <a href="last-expedition/privacy/">Privacy policy</a>
+</footer>
+</body>
+</html>
